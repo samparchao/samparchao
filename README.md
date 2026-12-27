@@ -20,10 +20,10 @@ See how net worth changed from one month to the next. Track balances, transactio
 
 [Explore Parc Spend](https://github.com/samparchao/Parc-Spend) · [Download for Windows](https://github.com/samparchao/Parc-Spend/releases/latest)
 
-## Parc Picks
+## Parc Life
 
-Two phones, one decision. Pair up and vote on a show to watch, a takeaway to order or a meal to cook together.
+Plan the day, log a workout and see how your routines change over time. Parc Life is a personal dashboard with animated landscapes and an encrypted vault that stays on your device.
 
-<a href="https://github.com/samparchao/parc-picks"><img src="https://raw.githubusercontent.com/samparchao/parc-picks/main/docs/screenshots/decision-picker.jpg" width="240" alt="Parc Picks showing the TV and Food picker on a phone"></a>
+<a href="https://github.com/samparchao/FitnessApp"><img src="https://raw.githubusercontent.com/samparchao/FitnessApp/master/docs/screenshots/today.png" width="240" alt="Parc Life showing the Alpine lake dashboard with sample water and sleep entries"></a>
 
-[Try Parc Picks](https://parc-tv.sam-parchao.workers.dev/) · [View the source](https://github.com/samparchao/parc-picks)
+[Explore Parc Life](https://github.com/samparchao/FitnessApp)
