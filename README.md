@@ -24,6 +24,6 @@ See how net worth changed from one month to the next. Track balances, transactio
 
 Plan the day, log a workout and see how your routines change over time. Parc Life is a personal dashboard with animated landscapes and an encrypted vault that stays on your device.
 
-<a href="https://github.com/samparchao/FitnessApp"><img src="https://raw.githubusercontent.com/samparchao/FitnessApp/master/docs/screenshots/today.png" width="240" alt="Parc Life showing the Alpine lake dashboard with sample water and sleep entries"></a>
+<a href="https://github.com/samparchao/FitnessApp"><img src="assets/parc-life.png" width="240" alt="Parc Life showing the Alpine lake dashboard with sample water and sleep entries"></a>
 
 [Explore Parc Life](https://github.com/samparchao/FitnessApp)
